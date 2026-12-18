@@ -1,0 +1,1 @@
+// Main file for writing the code of Advent Of Code 2026 in C
